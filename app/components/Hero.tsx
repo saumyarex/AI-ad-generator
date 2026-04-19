@@ -66,14 +66,6 @@ function Hero() {
           </div>
         </div>
       </div>
-
-      <button
-        type="button"
-        aria-label="Open assistant"
-        className="absolute bottom-5 right-5 z-10 grid h-12 w-12 place-items-center rounded-full bg-blue-600 text-white shadow-sm transition hover:bg-blue-500"
-      >
-        <span className="h-4 w-4 rounded-sm border-2 border-white" />
-      </button>
     </section>
   );
 }
